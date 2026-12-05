@@ -1,0 +1,56 @@
+$body-bg: #080a0b;
+$body-color: #f8f9fa;
+$dark: #080a0b;
+
+@import "bootstrap";
+
+body {
+  background-color: #080a0b;
+}
+
+.ozone-navbar {
+  margin: 0.5rem;
+  padding: 1rem;
+  border: 1px solid #495057;
+  border-radius: 0.5rem;
+  background-color: #0d0f10;
+}
+
+.ozone-navbar .navbar-brand {
+  margin-right: 1.75rem;
+}
+
+.ozone-navbar .navbar-nav .nav-link {
+  padding-inline: 0.75rem;
+}
+
+.ozone-navbar .form-control {
+  width: 24rem;
+  max-width: calc(100vw - 3rem);
+  background-color: #080a0b;
+  color: #f8f9fa;
+  border-color: #495057;
+}
+
+.ozone-navbar .form-control::placeholder {
+  color: #adb5bd;
+}
+
+.ozone-navbar .btn-search {
+  width: 2.5rem;
+  height: 2.5rem;
+  display: grid;
+  place-items: center;
+  padding: 0;
+}
+
+@media (max-width: 767.98px) {
+  .ozone-navbar .form-control {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .ozone-navbar form {
+    margin-top: 0.75rem;
+  }
+}
